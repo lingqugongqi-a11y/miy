@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1776143213851,
+      "tag": "0000_spooky_ironclad",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1776143288494,
+      "tag": "0001_workable_alex_wilder",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1776210885981,
+      "tag": "0002_safe_oracle",
+      "breakpoints": true
+    }
+  ]
+}
